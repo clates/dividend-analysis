@@ -243,3 +243,5 @@ Date,Ticker,Action,Price,Shares,Value,CashReserves,PricePnL,DivCaptured,TotalPnL
 2026-12-02,NVDA,DIVIDEND,0.25,2.841739,0.71,0.71,,0.71,0.71,Dividend Payment
 2026-12-02,LRCX,DIVIDEND,0.33,2.441545,0.81,1.52,,0.81,0.81,Dividend Payment
 2026-12-03,LIN,DIVIDEND,1.6,0.899996,1.44,2.96,,1.44,1.44,Dividend Payment
+2026-12-04,DELL,SELL,354.99,0.900445,319.65,322.61,-187.45,0.57,-186.89,45 days post-div
+2026-12-04,PM,BUY,190.72,1.691564,322.61,0.0,,0.0,,Div in 34 days
